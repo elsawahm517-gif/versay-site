@@ -24,6 +24,7 @@ img{max-width:100%;display:block}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(15,43,76,.18)}
 .btn.wa{background:#1fa855;color:#fff}
 .btn.blue{background:var(--blue);color:#fff}
+.btn.fb{background:#1877f2;color:#fff}
 .btn.line{border:2px solid var(--navy);color:var(--navy)}
 .btn svg{width:20px;height:20px;fill:currentColor}
 /* header */
@@ -106,6 +107,9 @@ section{padding:80px 0}
 footer{background:#0a1f38;color:#b9c7d9;padding:34px 0;font-size:14.5px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
 footer .logo b{color:#fff}footer .logo small{color:#9fb6d3}
+footer .social{display:flex;gap:12px;align-items:center}
+footer .social a{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#16324f}
+footer .social svg{width:20px;height:20px;fill:#fff}
 .fab{position:fixed;bottom:22px;left:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
 .fab svg{width:32px;height:32px;fill:#fff}
 </style>
@@ -113,7 +117,8 @@ footer .logo b{color:#fff}footer .logo small{color:#9fb6d3}
 <body>
 <svg width="0" height="0" style="position:absolute">
  <symbol id="vlogo" viewBox="0 0 100 100"><path d="M6 14h30l14 34 14-34h30L50 92z" fill="#0f2b4c"/><path d="M22 14h12l16 38 16-38h12L50 74z" fill="#1f6fd1"/><path d="M38 14h24L50 42z" fill="#fff"/><path d="M42 14h16l-8 18z" fill="#0f2b4c"/></symbol>
- <symbol id="wa" viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2a13 13 0 0 0 6.5 1.7C23.2 28.7 29 23 29 15.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.2 1.2-3.7-.3-.4a10.5 10.5 0 0 1-1.8-5.7C5 10 9.9 5.3 16 5.3S27 10 27 15.8s-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.3-.7.1a8.7 8.7 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 2-.8 2.3-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></symbol>
+ <symbol id="wa" viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2a13 13 0 0 0 6.5 1.7C23.2 28.7 29 23 29 15.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.2 1.2-3.7-.3-.4a10.5 10.5 0 0 1-1.8-5.7C5 10 9.9 5.300 16 5.3S27 10 27 15.8s-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.3-.7.1a8.7 8.7 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.700.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 2-.8 2.3-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></symbol>
+ <symbol id="fbi" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6V14h2.7v8z"/></symbol>
  <symbol id="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
  <symbol id="clk" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.5 2.1-.8 1.3L11 13V7h2z"/></symbol>
@@ -192,10 +197,12 @@ footer .logo b{color:#fff}footer .logo small{color:#9fb6d3}
   <h3>تواصل معنا</h3>
   <div class="row"><svg><use href="#wa"/></svg><span>واتساب: <a href="https://wa.me/201043531079" target="_blank" rel="noopener">01043531079</a></span></div>
   <div class="row"><svg><use href="#ph"/></svg><span>اتصال: <a href="tel:+201043531079">01043531079</a></span></div>
+  <div class="row"><svg><use href="#fbi"/></svg><span>فيسبوك: <a href="https://www.facebook.com/profile.php?id=61597848765386" target="_blank" rel="noopener">Versay فيرساي</a></span></div>
   <div class="row"><svg><use href="#pin"/></svg><span>المنصورة - شارع جيهان بجوار برج السلاب</span></div>
   <div class="row"><svg><use href="#clk"/></svg><span>من 10 صباحاً إلى 6 مساءً</span></div>
   <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:10px">
    <a class="btn wa" href="https://wa.me/201043531079" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>راسلنا الآن</a>
+   <a class="btn fb" href="https://www.facebook.com/profile.php?id=61597848765386" target="_blank" rel="noopener"><svg><use href="#fbi"/></svg>صفحتنا على فيسبوك</a>
    <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%A8%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%AC%D9%8A%D9%87%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>الموقع على الخريطة</a>
   </div>
   <p class="note">مكتب Versay يقدم خدمات تجهيز الملفات والميزانيات ودراسات الجدوى، ولا يقدم تمويلاً مباشراً. قرار الموافقة أو الرفض يعود للجهة الممولة.</p>
@@ -207,7 +214,7 @@ footer .logo b{color:#fff}footer .logo small{color:#9fb6d3}
 <footer><div class="wrap">
  <a class="logo" href="#top"><svg><use href="#vlogo"/></svg><span><b>Versay</b><small>فيرساي</small></span></a>
  <span>© 2026 مكتب Versay · بالشراكة مع Cesar 4 Consult</span>
- <span dir="ltr">01043531079</span>
+ <span class="social"><a href="https://www.facebook.com/profile.php?id=61597848765386" target="_blank" rel="noopener" aria-label="فيسبوك"><svg><use href="#fbi"/></svg></a><a href="https://wa.me/201043531079" target="_blank" rel="noopener" aria-label="واتساب"><svg><use href="#wa"/></svg></a><span dir="ltr">01043531079</span></span>
 </div></footer>
 <a class="fab" href="https://wa.me/201043531079" target="_blank" rel="noopener" aria-label="واتساب"><svg><use href="#wa"/></svg></a>
 </body>
