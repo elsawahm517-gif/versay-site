@@ -15,7 +15,7 @@
 <style>
 :root{--ink:#0f2b4c;--blue:#1f6fd1;--sky:#eaf3ff;--sky2:#d6e8ff;--mint:#12b981;--text:#22344d;--muted:#64748b;--line:#e3ebf5;--r:22px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:hidden}
 body{font-family:'Tajawal',system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.75;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
@@ -105,7 +105,7 @@ section{padding:84px 0}
 .status.err{background:#fff1f1;color:#b4232b}
 .status a{text-decoration:underline;font-weight:800}
 .hint{color:var(--muted);font-size:14px;margin-top:-12px;margin-bottom:18px}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.hp{position:absolute;right:0;top:0;width:1px;height:1px;opacity:0;overflow:hidden;clip-path:inset(50%)}
 /* feasibility */
 .feas .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .feas .pic{border-radius:28px;overflow:hidden;position:relative;aspect-ratio:850/882;direction:ltr;box-shadow:0 24px 60px rgba(15,43,76,.14)}
@@ -193,7 +193,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
 
 <section class="up" id="upload"><div class="wrap">
  <div class="title"><div><span class="eyebrow">استكمال الأوراق</span><h2>ارفع أوراقك هنا</h2></div><p>اختار الورق اللي معاك وارفعه، وفريق Versay هيراجعه ويتواصل معاك على رقمك.</p></div>
- <form class="upbox" id="vForm" novalidate>
+ <form class="upbox" id="vForm" novalidate style="position:relative">
   <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
   <div class="fields">
    <div><label for="vName">الاسم بالكامل</label><input id="vName" name="name" autocomplete="name" placeholder="الاسم الثلاثي" required></div>
